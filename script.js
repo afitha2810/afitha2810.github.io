@@ -46,6 +46,14 @@ const CERTIFICATES = {
     alt: "Certificate of Participation awarded to Afitha M (26CH003) for Rural Outreach and Community Empowerment by NSS Cell, KPR Institute of Engineering and Technology",
     desc: "Participated in 'Rural Outreach and Community Empowerment' organised by the National Service Scheme (NSS) Cell as part of the First-Year Orientation Programme at KPR Institute of Engineering and Technology (19.08.2026 to 08.09.2026).",
     link: "certificates/03%20AFITHA%20M%2026CH003.pdf"
+  },
+  fusion: {
+    title: "FUSION 2026 — 24-Hours Hardware Hackathon (T23)",
+    date: "December 04–05, 2026",
+    img: "assets/fusion-2026-certificate.png",
+    alt: "Certificate of Participation awarded to Afitha M (I CH-A) for FUSION 2026 – 24-Hours Hardware Hackathon on Theme 6 – Safety, Security and Disaster Management",
+    desc: "Certificate of Participation awarded to Afitha M (I CH-A) for FUSION 2026 – 24-Hours Hardware Hackathon on 'Theme 6 – Safety, Security and Disaster Management', organized by the Department of First Year Engineering, KPR Institute of Engineering and Technology, in association with the Institution's Innovation Council (IIC, Ministry of Education Initiative), held on 04–05 December 2026.",
+    link: "certificates/T23%20-%20Afitha%20M.pdf"
   }
 };
 

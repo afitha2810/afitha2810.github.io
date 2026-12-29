@@ -18,13 +18,14 @@ Personal engineering portfolio for **Afitha M** — First-Year B.E. Chemical Eng
   - **Biodegradable Plastic from Water Hyacinth** — KPRIET Project Expo
   - **Food Wastage Audit Report** — IGEN GREENDAY 2026 SDG 13 Climate Action
 - **Open-Source GitHub Section**: Static snapshot of all 3 repositories (`fertilizer-npk-blending-calculator`, `rescue-probe-kit`, `afitha2810.github.io`) with automatic live refresh from the GitHub API when online.
-- **Verified Certificates Gallery (6)** with category filters & lightbox preview:
+- **Verified Certificates Gallery (7)** with category filters & lightbox preview:
   1. AXIOS '26 — 2nd Place in "BIG BULL" (PSG College of Technology)
-  2. MATLAB Onramp — 100% Completion (MathWorks Training Services)
-  3. IGEN GREENDAY 2026 — SDG 13 Climate Action
-  4. IDEA PITCH — KPRIET Dept. of ECE & ISTE Coimbatore
-  5. Project Expo — Biodegradable Plastic from Water Hyacinth (KPRIET)
-  6. Rural Outreach & Community Empowerment — NSS Cell (KPRIET First-Year Orientation)
+  2. FUSION 2026 — 24-Hours Hardware Hackathon, Theme 6 (KPRIET & IIC, `T23 - Afitha M.pdf`)
+  3. MATLAB Onramp — 100% Completion (MathWorks Training Services)
+  4. IGEN GREENDAY 2026 — SDG 13 Climate Action
+  5. IDEA PITCH — KPRIET Dept. of ECE & ISTE Coimbatore
+  6. Project Expo — Biodegradable Plastic from Water Hyacinth (KPRIET)
+  7. Rural Outreach & Community Empowerment — NSS Cell (KPRIET First-Year Orientation)
 
 ## Updating `https://afitha2810.github.io`
 
