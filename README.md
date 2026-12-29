@@ -10,7 +10,9 @@ Personal engineering portfolio for **Afitha M** — First-Year B.E. Chemical Eng
 
 ## What's Inside
 
-- **Hero & Bento Profile Card**: Cropped portrait (`assets/afitha-portrait.jpg`), verified academic identity, live KPI tiles, and side-by-side clickable **LinkedIn** and **GitHub** cards.
+- **Hero & Bento Profile Card**: Cropped portrait (`assets/afitha-portrait.jpg`), verified academic identity, live KPI tiles, and side-by-side clickable **LinkedIn (500+ connections)** and **GitHub** cards.
+- **Experience, Internships & Leadership**: InAmigos Foundation (Copywriting & Content Writing Intern), Internshala Student Partner (ISP), Open Knowledge Initiatives Trainee (IIIT Hyderabad), NCC `'A'` Certificate, and co-curriculars (Choir, Varsity Basketball, Powerplay Chess Club).
+- **Education & Languages**: KPRIET (B.E./B.Tech. Chemical Engineering, 2026–2030), The Camford International School (Class XII PCMB, 2014–2026), and 4 languages (English, Tamil, Hindi, Urdu).
 - **Featured Projects (5)**:
   - **Fertilizer NPK Blending Calculator** (C, U25RCSG01 Mini-Project) — live GitHub repo & 31-page PDF report
   - **Rescue Probe Kit — Team VIGILANT** (ESP32 / C++, 24-hr hackathon) — live GitHub repo, PDF report & DOCX
