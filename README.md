@@ -1,18 +1,31 @@
-# Afitha M — Official Portfolio (`afitha2810.github.io`)
+# Afitha M — Official Portfolio (`https://afitha2810.github.io`)
 
-Official portfolio website for **Afitha M** — First-Year B.E. Chemical Engineering undergraduate at **KPR Institute of Engineering and Technology** (Class of 2030).
+Personal engineering portfolio for **Afitha M** — First-Year B.E. Chemical Engineering undergraduate (`26CH003`, Batch of 2030) at **KPR Institute of Engineering and Technology**, Coimbatore, Tamil Nadu, India.
 
-## Official Links Featured on the Site
+## Official Profiles
 
-- **Website URL (GitHub Pages)**: `https://afitha2810.github.io`
-- **LinkedIn**: `https://www.linkedin.com/in/afitha-m-85608039a/`
-- **GitHub**: `https://github.com/afitha2810`
+- **Live Website**: [afitha2810.github.io](https://afitha2810.github.io/)
+- **LinkedIn**: [linkedin.com/in/afitha-m-85608039a](https://www.linkedin.com/in/afitha-m-85608039a/)
+- **GitHub**: [github.com/afitha2810](https://github.com/afitha2810)
 
-## How to Publish Online (`https://afitha2810.github.io`)
+## What's Inside
 
-A clean, upload-ready copy of only the public website files (excluding private screenshots and large `.psd` source files) is located in `publish\`.
+- **Hero & Bento Profile Card**: Cropped portrait (`assets/afitha-portrait.jpg`), verified academic identity, live KPI tiles, and side-by-side clickable **LinkedIn** and **GitHub** cards.
+- **Featured Projects (5)**:
+  - **Fertilizer NPK Blending Calculator** (C, U25RCSG01 Mini-Project) — live GitHub repo & 31-page PDF report
+  - **Rescue Probe Kit — Team VIGILANT** (ESP32 / C++, 24-hr hackathon) — live GitHub repo, PDF report & DOCX
+  - **RESQBOT** — Preliminary Patent Invention Disclosure Report v1.0 (India)
+  - **Biodegradable Plastic from Water Hyacinth** — KPRIET Project Expo
+  - **Food Wastage Audit Report** — IGEN GREENDAY 2026 SDG 13 Climate Action
+- **Open-Source GitHub Section**: Static snapshot of all 3 repositories (`fertilizer-npk-blending-calculator`, `rescue-probe-kit`, `afitha2810.github.io`) with automatic live refresh from the GitHub API when online.
+- **Verified Certificates Gallery (6)** with category filters & lightbox preview:
+  1. AXIOS '26 — 2nd Place in "BIG BULL" (PSG College of Technology)
+  2. MATLAB Onramp — 100% Completion (MathWorks Training Services)
+  3. IGEN GREENDAY 2026 — SDG 13 Climate Action
+  4. IDEA PITCH — KPRIET Dept. of ECE & ISTE Coimbatore
+  5. Project Expo — Biodegradable Plastic from Water Hyacinth (KPRIET)
+  6. Rural Outreach & Community Empowerment — NSS Cell (KPRIET First-Year Orientation)
 
-1. Sign in to [github.com/afitha2810](https://github.com/afitha2810) and click **New repository**.
-2. Name the repository **exactly** `afitha2810.github.io` (Public) and create it.
-3. Click **uploading an existing file**, open `C:\Users\DELL\Documents\code\publish`, select **all** items inside `publish\` (`index.html`, `styles.css`, `script.js`, `assets`, `certificates`), drag them in, and click **Commit changes**.
-4. Wait ~1–2 minutes, then visit `https://afitha2810.github.io` from any phone or computer.
+## Updating `https://afitha2810.github.io`
+
+A clean upload-ready folder (excluding private screenshots and large `.psd` source files) is located at `publish\`. Drag the contents of `publish\` into your `afitha2810.github.io` repository on GitHub and commit to publish this latest version live.
